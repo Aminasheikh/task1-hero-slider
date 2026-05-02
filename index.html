@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hasnain Karimain Educational Academy — modern home page with featured projects and services." />
+  <title>Hasnain Karimain Academy — Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" role="banner">
+    <div class="nav-inner">
+      <a href="#" class="brand" aria-label="Hasnain Karimain Academy home">
+        <span class="brand-mark">HK</span>
+        <span class="brand-text">Hasnain Karimain<br><em>Academy</em></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="nav-cta">Enroll Now</a>
+    </div>
+  </header>
+
+  <!-- ============ HERO SLIDER ============ -->
+  <section
+    class="hero"
+    id="home"
+    aria-roledescription="carousel"
+    aria-label="Featured projects and services"
+  >
+    <div class="slider" id="slider">
+      <!-- Slides are injected dynamically from JS / JSON -->
+    </div>
+
+    <!-- Prev / Next controls -->
+    <button
+      class="slider-btn slider-btn--prev"
+      id="prevBtn"
+      aria-label="Previous slide"
+      type="button"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+    <button
+      class="slider-btn slider-btn--next"
+      id="nextBtn"
+      aria-label="Next slide"
+      type="button"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+
+    <!-- Dots indicators -->
+    <div class="slider-dots" id="dots" role="tablist" aria-label="Choose slide"></div>
+
+    <!-- Progress bar -->
+    <div class="slider-progress" aria-hidden="true"><span id="progressBar"></span></div>
+  </section>
+
+  <!-- ============ SERVICES STRIP ============ -->
+  <section class="services" id="services">
+    <div class="services-head">
+      <p class="eyebrow">02 — What we do</p>
+      <h2>Built for builders. <em>Taught by practitioners.</em></h2>
+    </div>
+    <div class="services-grid">
+      <article class="service-card">
+        <span class="service-num">01</span>
+        <h3>Web Development</h3>
+        <p>Modern stacks — HTML, CSS, JavaScript, React, Node.js. Real projects from day one.</p>
+      </article>
+      <article class="service-card">
+        <span class="service-num">02</span>
+        <h3>AI &amp; Data</h3>
+        <p>Hands-on Python, machine learning fundamentals, and applied AI projects you can ship.</p>
+      </article>
+      <article class="service-card">
+        <span class="service-num">03</span>
+        <h3>Internships</h3>
+        <p>Structured 4–8 week programs with mentorship, weekly tasks, and a portfolio at the end.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div>
+        <p class="brand-text"><strong>Hasnain Karimain Academy</strong></p>
+        <p class="muted">Software House &amp; Training Center · Registered with SECP &amp; PSEB</p>
+      </div>
+      <p class="muted">© <span id="year"></span> All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

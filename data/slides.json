@@ -1,0 +1,38 @@
+[
+  {
+    "eyebrow": "01 — Featured Project",
+    "title": "AI Project Demo",
+    "titleAccent": "in production.",
+    "description": "A real-world machine learning pipeline built by our interns — from data prep to deployment. See how theory meets shipping code.",
+    "ctaText": "View Project",
+    "ctaLink": "#",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1920&q=80"
+  },
+  {
+    "eyebrow": "02 — Service",
+    "title": "Web Development",
+    "titleAccent": "the modern way.",
+    "description": "HTML, CSS, JavaScript, React, Node.js — taught project-first. Build a portfolio while you learn, not after.",
+    "ctaText": "Learn More",
+    "ctaLink": "#services",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1920&q=80"
+  },
+  {
+    "eyebrow": "03 — Internship",
+    "title": "Earn while you",
+    "titleAccent": "learn.",
+    "description": "Structured 4–8 week internships with mentorship, weekly tasks, and a finished portfolio you can ship to employers.",
+    "ctaText": "Apply Now",
+    "ctaLink": "#contact",
+    "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=80"
+  },
+  {
+    "eyebrow": "04 — Workshop",
+    "title": "Designing for the",
+    "titleAccent": "real web.",
+    "description": "Hands-on UI/UX workshops covering Figma, design systems, and the principles that separate good interfaces from forgettable ones.",
+    "ctaText": "Join Workshop",
+    "ctaLink": "#",
+    "image": "https://images.unsplash.com/photo-1561070791-2526d30994b8?auto=format&fit=crop&w=1920&q=80"
+  }
+]
